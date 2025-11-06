@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    padding: 200px;
+    background-color: #043915;
+    color: white;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+.menu-container ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-container li {
+    padding: 5px 15px;
+    margin: 10px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.menu-container li:hover, .menu-container li:active {
+    color: #FFFD8F;
+    border: 2px solid #FFFD8F;
+    cursor: pointer;
+}
+
+.recipe-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: #FFFD8F;
+}
+
+.recipe {
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#close {
+    padding: 5px 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-style: none;
+    border-radius: 3px;
+    color: #043915;
+    background-color: #B0CE88;
+    border: 1px solid #B0CE88;
+}
+
+#close:active {
+    color: #011407;
+    box-shadow: 2px 1px 2px 1px #011407;
+}
+
+@media (max-width: 655px) {
+    body {
+        height: 100%;
+        padding: 100px;
+    }
+}
